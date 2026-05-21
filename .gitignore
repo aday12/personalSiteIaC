@@ -1,3 +1,6 @@
 .env
 .terraform/
-.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars        # if it contains secrets
+crash.log
